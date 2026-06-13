@@ -98,7 +98,7 @@ Todos os gráficos abaixo foram salvos na pasta `outputs/figures/`:
 
 ---
 
-## 🎬 Apresentação e Relatórios
-* **Entrega 1 - Relatório de Escopo (PDF):** Localizado em `anexos/C1_PI3 (2).pdf`.
-* **Vídeo de Apresentação:** O link para assistir o vídeo demonstrando o MVP em execução está listado no repositório.
+## 🎬 Apresentação e Relatórios bem
+* **Entrega 1 - Relatório de Escopo (PDF).
+* **Vídeo de Apresentação:** O link para assistir o vídeo demonstrando o MVP em execução: https://youtu.be/q-lFcJET4M0?si=uxGtBzn2QjTlXgdF .
 * **Membros do Grupo:** Bernardo Abner e Samuel Lucas.
